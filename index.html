@@ -1,0 +1,130 @@
+
+<head>
+  <meta charset="UTF-8">
+  <title>Paytm-style Navbar</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .navbar-nav .nav-link {
+      font-weight: 600;
+      padding: 0.5rem 1rem;
+    }
+
+    .dropdown:hover .dropdown-menu {
+      display: block;
+      margin-top: 0;
+      /* removes the default delay */
+    }
+
+    .navbar-brand img {
+      height: 30px;
+    }
+
+    .btn-signin {
+      background-color: #002970;
+      color: white;
+      border-radius: 999px;
+      padding: 5px 15px;
+      display: flex;
+      align-items: center;
+    }
+
+    .btn-signin img {
+      height: 25px;
+      margin-right: 5px;
+    }
+
+    .download-link {
+      color: #002970;
+      font-weight: 600;
+      text-decoration: none;
+      margin-right: 20px;
+    }
+
+    .download-link:hover {
+      text-decoration: underline;
+    }
+
+    .dropdown-toggle::after {
+      display: inline-block;
+      margin-left: 0.3em;
+      vertical-align: 0.2em;
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm px-4">
+    <a class="navbar-brand me-4" href="#">
+      <img src="https://pwebassets.paytm.com/commonwebassets/paytmweb/header/images/logo_new.svg" width="100"
+        alt="Paytm Logo">
+    </a>
+
+    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="ticketDropdown" role="button">Ticket Booking</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Bus</a></li>
+          <li><a class="dropdown-item" href="#">Train</a></li>
+          <li><a class="dropdown-item" href="#">Flight</a></li>
+        </ul>
+      </li>
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="rechargeDropdown" role="button">Recharge & Bills</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Mobile Recharge</a></li>
+          <li><a class="dropdown-item" href="#">DTH</a></li>
+        </ul>
+      </li>
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#">Payments & Services</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Send Money</a></li>
+          <li><a class="dropdown-item" href="#">Wallet</a></li>
+        </ul>
+      </li>
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#">Paytm for Business</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Business Payments</a></li>
+        </ul>
+      </li>
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#">Company</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">About Us</a></li>
+          <li><a class="dropdown-item" href="#">Careers</a></li>
+        </ul>
+      </li>
+    </ul>
+
+    <a class="download-link" href="#"><img
+        src="https://pwebassets.paytm.com/commonwebassets/paytmweb/header/images/downloadApp.svg"> Download App</a>
+    <button class="btn btn-signin">
+      <img src="https://pwebassets.paytm.com/commonwebassets/paytmweb/header/images/logoutImg.svg" />
+      Sign In
+    </button>
+  </nav>
+
+  <div class="container">
+    <div class="row">
+      <div class="col">
+        <div><img src="https://assetscdn1.paytm.com/images/catalog/view/342367/1725447383123.png"></div>
+        <div>
+          <h5>Pay anyone directly from your bank account.</h5>
+          <p>Pay anyone, everywhere. Make contactless & secure payments in-stores or online using Paytm UPI or Directly
+            from your Bank Account. Plus, send & receive money from anyone.</p>
+        </div>
+        <div><img src="https://assetscdn1.paytm.com/images/catalog/view_item/2834703/1725432129171.png"><img src="https://assetscdn1.paytm.com/images/catalog/view_item/2834704/1725432148873.png"></div>
+      </div>
+      <div class="col"><img src="https://assetscdn1.paytm.com/images/catalog/view/1725447382730.png"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
